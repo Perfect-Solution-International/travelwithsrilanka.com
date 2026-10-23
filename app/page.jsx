@@ -1,18 +1,20 @@
 'use client';
 
 import { useState } from 'react';
+import dynamic from 'next/dynamic';
 import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
 import Destinations from '@/components/Destinations';
 import Packages from '@/components/Packages';
-import TripCalculator from '@/components/TripCalculator';
 import WhyUs from '@/components/WhyUs';
-import Testimonials from '@/components/Testimonials';
-import Faq from '@/components/Faq';
-import BookingInquiry from '@/components/BookingInquiry';
 import Footer from '@/components/Footer';
-import TourModal from '@/components/TourModal';
 import { CheckIcon } from '@/components/Icons';
+
+const TripCalculator = dynamic(() => import('@/components/TripCalculator'));
+const BookingInquiry = dynamic(() => import('@/components/BookingInquiry'));
+const Testimonials = dynamic(() => import('@/components/Testimonials'));
+const Faq = dynamic(() => import('@/components/Faq'));
+const TourModal = dynamic(() => import('@/components/TourModal'), { ssr: false });
 
 const CURRENCY_RATES = {
   USD: { symbol: '$', rate: 1.0, format: (val) => `$${Math.round(val).toLocaleString()}` },

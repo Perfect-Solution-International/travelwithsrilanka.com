@@ -16,7 +16,7 @@ const ALL_DESTINATIONS = [
     basePrice: 480,
     rating: '5.0 (148)',
     badge: 'Highlands · Tea Country',
-    image: '/images/ella-nine-arch.jpg',
+    image: '/images/ella-nine-arch-card.webp',
     excerpt: 'Walk among misty tea estates, hike Little Adam\'s Peak, and witness the iconic vintage train traversing ancient stone arches.',
     highlights: ['Tea Factory Tours', '1st Class Blue Train', 'Ravana Waterfalls', 'Nine Arch Bridge Panorama']
   },
@@ -28,7 +28,7 @@ const ALL_DESTINATIONS = [
     basePrice: 420,
     rating: '5.0 (220)',
     badge: 'UNESCO Citadel',
-    image: '/images/sigiriya-rock.jpg',
+    image: '/images/sigiriya-rock-card.webp',
     excerpt: 'Ascend King Kashyapa\'s dramatic 5th-century palace in the sky, marvel at ancient frescoes, and explore royal water gardens.',
     highlights: ['Lion Rock Citadel', 'Minneriya Safari', 'Dambulla Cave Temple', 'Polonnaruwa Ancient Ruins']
   },
@@ -40,7 +40,7 @@ const ALL_DESTINATIONS = [
     basePrice: 390,
     rating: '4.8 (195)',
     badge: 'Turquoise Coast',
-    image: '/images/mirissa-beach.jpg',
+    image: '/images/mirissa-beach-card.webp',
     excerpt: 'Soak in golden sunshine at Coconut Tree Hill, embark on ethical blue whale expeditions, and stroll the cobblestones of 17th-century Galle Fort.',
     highlights: ['Blue Whale Catamaran', 'Galle Dutch Fort', 'Secret Beach & Sunset', 'Sea Turtle Sanctuary']
   },
@@ -52,7 +52,7 @@ const ALL_DESTINATIONS = [
     basePrice: 520,
     rating: '4.9 (182)',
     badge: 'Wildlife Sanctuary',
-    image: '/images/yala-safari.jpg',
+    image: '/images/yala-safari-card.webp',
     excerpt: 'The world\'s highest leopard density. Track elusive big cats, sloth bears, wild elephants, and exotic birds in customized 4x4 safari jeeps.',
     highlights: ['Leopard Tracking', 'Private 4x4 Safari', 'Glamping Stargazing', 'Tissamaharama Lakes']
   },
@@ -64,7 +64,7 @@ const ALL_DESTINATIONS = [
     basePrice: 440,
     rating: '4.9 (160)',
     badge: 'Little England · Valleys',
-    image: '/images/nuwara-eliya.jpg',
+    image: '/images/nuwara-eliya-card.webp',
     excerpt: 'Emerald hills wrapped in cool alpine mist. Sip world-renowned single-origin Ceylon tea in historic colonial bungalows and see Gregory Lake.',
     highlights: ['Tea Estate High Tea', 'Horton Plains Hike', 'Lake Gregory Boating', 'Colonial Heritage Club']
   },
@@ -76,7 +76,7 @@ const ALL_DESTINATIONS = [
     basePrice: 360,
     rating: '4.8 (175)',
     badge: 'Sacred Hill Capital',
-    image: '/images/kandy-heritage.jpg',
+    image: '/images/kandy-heritage-card.webp',
     excerpt: 'Surrounded by forested hills and sacred tranquility. Visit the Golden Temple of the Sacred Tooth Relic and Royal Peradeniya Botanical Gardens.',
     highlights: ['Temple of the Tooth Relic', 'Peradeniya Gardens', 'Kandyan Cultural Dance', 'Kandy Lake Promenade']
   },
@@ -88,7 +88,7 @@ const ALL_DESTINATIONS = [
     basePrice: 350,
     rating: '4.8 (145)',
     badge: 'Golden Riviera',
-    image: '/images/bentota-beach.jpg',
+    image: '/images/bentota-beach-card.webp',
     excerpt: 'Lush mangrove river safaris through cinnamon islands, luxury beachfront spa resorts, and thrilling watersports on tranquil lagoons.',
     highlights: ['Madu River Boat Safari', 'Cinnamon Peeling Demo', 'Brief Garden Estate', 'Water Sports Lagoon']
   },
@@ -100,7 +100,7 @@ const ALL_DESTINATIONS = [
     basePrice: 560,
     rating: '5.0 (98)',
     badge: 'VIP Colonial Bungalows',
-    image: '/images/tea-trails-villa.jpg',
+    image: '/images/tea-trails-villa-card.webp',
     excerpt: 'Relish timeless colonial luxury in historic planter bungalows overlooking Castlereagh Lake. Enjoy private high teas and mountain infinity pools.',
     highlights: ['Historic Planter Bungalows', 'Lake Castlereagh Kayaking', 'Private High Tea Experience', 'Infinity Mountain Views']
   }
@@ -199,6 +199,8 @@ export default function DestinationsPage() {
                     src={dest.image} 
                     alt={dest.title} 
                     className="card-img" 
+                    width={380}
+                    height={230}
                     loading="lazy" 
                     decoding="async"
                   />

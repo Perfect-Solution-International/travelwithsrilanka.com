@@ -18,18 +18,19 @@ export default function Footer() {
         {/* Brand Column */}
         <div>
           <div className="footer-logo-wrap">
-            <Link href="/" aria-label="Travel with Sri Lanka">
-              <img 
-                src="/logo-transparent.png?v=9" 
-                alt="Travel with Sri Lanka Logo" 
-                className="footer-logo-img"
-                loading="lazy"
-                decoding="async"
-                onError={(e) => {
-                  e.target.onerror = null;
-                  e.target.src = '/logo.png';
-                }}
-              />
+            <Link prefetch={false} href="/" aria-label="Travel with Sri Lanka">
+              <picture>
+                <source srcSet="/logo-optimized.webp" type="image/webp" />
+                <img 
+                  src="/logo-optimized.png" 
+                  alt="Travel with Sri Lanka Logo" 
+                  className="footer-logo-img"
+                  width={180}
+                  height={70}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
             </Link>
             <div>
               <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.25rem', fontWeight: 800, display: 'block' }}>
@@ -75,12 +76,12 @@ export default function Footer() {
         <div>
           <h4 className="f-title">Quick Destinations</h4>
           <ul className="f-list">
-            <li><Link href="/destinations">Ella Nine Arch &amp; Tea Hills</Link></li>
-            <li><Link href="/destinations">Sigiriya Lion Rock Fortress</Link></li>
-            <li><Link href="/destinations">Mirissa &amp; Southern Coast</Link></li>
-            <li><Link href="/destinations">Yala Leopard Safari</Link></li>
-            <li><Link href="/destinations">Nuwara Eliya Tea Country</Link></li>
-            <li><Link href="/destinations">Galle Dutch Fort</Link></li>
+            <li><Link prefetch={false} href="/destinations">Ella Nine Arch &amp; Tea Hills</Link></li>
+            <li><Link prefetch={false} href="/destinations">Sigiriya Lion Rock Fortress</Link></li>
+            <li><Link prefetch={false} href="/destinations">Mirissa &amp; Southern Coast</Link></li>
+            <li><Link prefetch={false} href="/destinations">Yala Leopard Safari</Link></li>
+            <li><Link prefetch={false} href="/destinations">Nuwara Eliya Tea Country</Link></li>
+            <li><Link prefetch={false} href="/destinations">Galle Dutch Fort</Link></li>
           </ul>
         </div>
 
@@ -88,12 +89,12 @@ export default function Footer() {
         <div>
           <h4 className="f-title">Tour Packages</h4>
           <ul className="f-list">
-            <li><Link href="/packages">Grand Ceylon Odyssey (10 Days)</Link></li>
-            <li><Link href="/packages">Wildlife &amp; Leopard Safari (6 Days)</Link></li>
-            <li><Link href="/packages">Honeymoon &amp; Luxury Villas (7 Days)</Link></li>
-            <li><Link href="/trip-planner">Customized Itinerary Planner</Link></li>
-            <li><Link href="/why-us">Why Travel With Us</Link></li>
-            <li><Link href="/reviews">Traveler Reviews</Link></li>
+            <li><Link prefetch={false} href="/packages">Grand Ceylon Odyssey (10 Days)</Link></li>
+            <li><Link prefetch={false} href="/packages">Wildlife &amp; Leopard Safari (6 Days)</Link></li>
+            <li><Link prefetch={false} href="/packages">Honeymoon &amp; Luxury Villas (7 Days)</Link></li>
+            <li><Link prefetch={false} href="/trip-planner">Customized Itinerary Planner</Link></li>
+            <li><Link prefetch={false} href="/why-us">Why Travel With Us</Link></li>
+            <li><Link prefetch={false} href="/reviews">Traveler Reviews</Link></li>
           </ul>
         </div>
 
@@ -101,11 +102,11 @@ export default function Footer() {
         <div>
           <h4 className="f-title">Trust &amp; Legal</h4>
           <ul className="f-list">
-            <li><Link href="/privacy-policy">Privacy Policy</Link></li>
-            <li><Link href="/terms-conditions">Terms &amp; Conditions</Link></li>
-            <li><Link href="/traveler-protection">Traveler Protection</Link></li>
-            <li><Link href="/why-us">Guest Safety Guarantee</Link></li>
-            <li><Link href="/contact">Concierge Support</Link></li>
+            <li><Link prefetch={false} href="/privacy-policy">Privacy Policy</Link></li>
+            <li><Link prefetch={false} href="/terms-conditions">Terms &amp; Conditions</Link></li>
+            <li><Link prefetch={false} href="/traveler-protection">Traveler Protection</Link></li>
+            <li><Link prefetch={false} href="/why-us">Guest Safety Guarantee</Link></li>
+            <li><Link prefetch={false} href="/contact">Concierge Support</Link></li>
           </ul>
         </div>
 
@@ -148,13 +149,18 @@ export default function Footer() {
               title="Visit Perfect Solution International"
               aria-label="Developed by Perfect Solution International"
             >
-              <img 
-                src="/perfect-solution-logo.png" 
-                alt="Perfect Solution International" 
-                className="dev-by-logo" 
-                loading="lazy"
-                decoding="async"
-              />
+              <picture>
+                <source srcSet="/perfect-solution-logo-opt.webp" type="image/webp" />
+                <img 
+                  src="/perfect-solution-logo-opt.png" 
+                  alt="Perfect Solution International" 
+                  className="dev-by-logo" 
+                  width={120}
+                  height={37}
+                  loading="lazy" 
+                  decoding="async" 
+                />
+              </picture>
             </a>
           </div>
         </div>

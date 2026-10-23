@@ -30,13 +30,26 @@ export default function Hero({ onSearchSubmit }) {
     <section className="hero-section" id="hero">
       {/* Background Panorama */}
       <div className="hero-backdrop-container">
-        <img 
-          src="https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&w=2000&q=85" 
-          alt="Scenic Nine Arch Bridge Ella Sri Lanka" 
-          className="hero-bg-img"
-          fetchPriority="high"
-          decoding="async"
-        />
+        <picture>
+          <source 
+            media="(max-width: 768px)" 
+            srcSet="/images/hero-bg-mobile.webp" 
+            type="image/webp" 
+          />
+          <source 
+            media="(min-width: 769px)"
+            srcSet="/images/hero-bg-desktop.webp" 
+            type="image/webp" 
+          />
+          <img 
+            src="/images/hero-bg-desktop.webp" 
+            alt="Scenic Nine Arch Bridge Ella Sri Lanka" 
+            className="hero-bg-img"
+            width={1600}
+            height={900}
+            fetchPriority="high"
+          />
+        </picture>
         <div className="hero-backdrop-gradient"></div>
       </div>
 

@@ -1,4 +1,19 @@
+import { Outfit, Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
+
+const outfit = Outfit({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-outfit',
+  preload: true,
+});
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-plus-jakarta',
+  preload: true,
+});
 
 export const metadata = {
   title: 'Travel with Sri Lanka | by Hobby & Tours | Luxury Expeditions',
@@ -8,9 +23,11 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" data-theme="dark">
+    <html lang="en" data-theme="dark" className={`${outfit.variable} ${plusJakartaSans.variable}`}>
       <head>
-        <link rel="icon" href="/api/logo" type="image/png" />
+        <link rel="icon" href="/logo-optimized.png" type="image/png" />
+        <link rel="preload" as="image" href="/images/hero-bg-mobile.webp" media="(max-width: 768px)" type="image/webp" fetchPriority="high" />
+        <link rel="preload" as="image" href="/images/hero-bg-desktop.webp" media="(min-width: 769px)" type="image/webp" fetchPriority="high" />
       </head>
       <body>
         {children}

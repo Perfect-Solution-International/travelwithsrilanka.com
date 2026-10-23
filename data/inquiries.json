@@ -1,5 +1,19 @@
 [
   {
+    "id": "INQ-1784",
+    "name": "Vihanga Tharuka",
+    "email": "pubudutharuka00@gmail.com",
+    "phone": "+94761415175",
+    "country": "Sri Lanka",
+    "date": "Flexible",
+    "travelers": 2,
+    "package": "Mirissa, Galle & South Coast",
+    "notes": "",
+    "status": "pending",
+    "estimatedValue": 1700,
+    "createdAt": "2026-10-23T12:59:00.783Z"
+  },
+  {
     "id": "INQ-5293",
     "name": "jane",
     "email": "jane@xyz.com",

@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import dynamic from 'next/dynamic';
 import { 
   SearchIcon, 
   CloseIcon,
@@ -13,7 +14,8 @@ import {
   ShieldIcon,
   ChevronRightIcon
 } from '@/components/Icons';
-import QuickBookModal from '@/components/QuickBookModal';
+
+const QuickBookModal = dynamic(() => import('@/components/QuickBookModal'), { ssr: false });
 
 const searchDataset = [
   // 1. Tour Packages
@@ -421,17 +423,19 @@ export default function Navbar() {
         <div className="header-top-container">
           {/* 1. TOP-LEFT LOGO (Placed at LEFT-TOP as requested) */}
           <Link href="/" className="top-left-logo-link" id="nav-brand-logo" aria-label="Travel with Sri Lanka">
-            <img 
-              src="/logo-transparent.png?v=9" 
-              alt="Travel with Sri Lanka by Hobby & Tours" 
-              className="top-left-logo-img"
-              fetchPriority="high"
-              decoding="async"
-              onError={(e) => {
-                e.target.onerror = null;
-                e.target.src = '/logo.png';
-              }}
-            />
+            <picture>
+              <source media="(max-width: 768px)" srcSet="/logo-mobile.webp" type="image/webp" />
+              <source media="(max-width: 768px)" srcSet="/logo-mobile.png" type="image/png" />
+              <source srcSet="/logo-optimized.webp" type="image/webp" />
+              <img 
+                src="/logo-optimized.png" 
+                alt="Travel with Sri Lanka by Hobby & Tours" 
+                className="top-left-logo-img"
+                width={230}
+                height={90}
+                decoding="async"
+              />
+            </picture>
           </Link>
 
           {/* 2. ENLARGED FLOATING PAGES LINK BAR WITH INTEGRATED SEARCH & BOOK TOUR BUTTON */}
@@ -441,6 +445,7 @@ export default function Navbar() {
                 <li key={item.href}>
                   <Link 
                     href={item.href} 
+                    prefetch={false}
                     className={`nav-capsule-link ${isCurrentActive(item.href) ? 'active' : ''}`}
                   >
                     {item.label}
@@ -541,6 +546,7 @@ export default function Navbar() {
               <li key={item.href}>
                 <Link 
                   href={item.href} 
+                  prefetch={false}
                   className={`mobile-link ${isCurrentActive(item.href) ? 'active' : ''}`}
                   onClick={() => setMobileMenuOpen(false)}
                 >

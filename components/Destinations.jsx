@@ -12,7 +12,7 @@ const DESTINATIONS = [
     basePrice: 480,
     rating: '5.0 (148)',
     badge: 'Highlands · Tea Country',
-    image: '/images/ella-nine-arch.jpg',
+    image: '/images/ella-nine-arch-card.webp',
     excerpt: 'Walk among misty tea estates, hike Little Adam\'s Peak, and witness the iconic vintage train traversing ancient stone arches.',
     highlights: ['Tea Factory Tours', '1st Class Blue Train', 'Ravana Waterfalls']
   },
@@ -24,7 +24,7 @@ const DESTINATIONS = [
     basePrice: 420,
     rating: '5.0 (220)',
     badge: 'UNESCO Citadel',
-    image: '/images/sigiriya-rock.jpg',
+    image: '/images/sigiriya-rock-card.webp',
     excerpt: 'Ascend King Kashyapa\'s dramatic 5th-century palace in the sky, marvel at ancient frescoes, and explore royal water gardens.',
     highlights: ['Lion Rock Citadel', 'Minneriya Safari', 'Dambulla Cave Temple']
   },
@@ -36,7 +36,7 @@ const DESTINATIONS = [
     basePrice: 390,
     rating: '4.8 (195)',
     badge: 'Turquoise Coast',
-    image: '/images/mirissa-beach.jpg',
+    image: '/images/mirissa-beach-card.webp',
     excerpt: 'Soak in golden sunshine at Coconut Tree Hill, embark on ethical blue whale expeditions, and stroll the cobblestones of 17th-century Galle Fort.',
     highlights: ['Blue Whale Catamaran', 'Galle Dutch Fort', 'Secret Beach & Sunset']
   },
@@ -48,7 +48,7 @@ const DESTINATIONS = [
     basePrice: 520,
     rating: '4.9 (182)',
     badge: 'Wildlife Sanctuary',
-    image: '/images/yala-safari.jpg',
+    image: '/images/yala-safari-card.webp',
     excerpt: 'The world\'s highest leopard density. Track elusive big cats, sloth bears, wild elephants, and exotic birds in customized 4x4 safari jeeps.',
     highlights: ['Leopard Tracking', 'Private 4x4 Safari', 'Glamping Stargazing']
   },
@@ -60,7 +60,7 @@ const DESTINATIONS = [
     basePrice: 440,
     rating: '4.9 (160)',
     badge: 'Little England · Valleys',
-    image: '/images/nuwara-eliya.jpg',
+    image: '/images/nuwara-eliya-card.webp',
     excerpt: 'Emerald hills wrapped in cool alpine mist. Sip world-renowned single-origin Ceylon tea in historic colonial bungalows and see Gregory Lake.',
     highlights: ['Tea Estate High Tea', 'Horton Plains Hike', 'Lake Gregory Boating']
   },
@@ -72,7 +72,7 @@ const DESTINATIONS = [
     basePrice: 360,
     rating: '4.8 (175)',
     badge: 'Sacred Kingdom',
-    image: '/images/kandy-heritage.jpg',
+    image: '/images/kandy-heritage-card.webp',
     excerpt: 'The last royal kingdom of Ceylon. Visit the Sacred Temple of the Tooth Relic, stroll Peradeniya Royal Botanical Gardens, and watch traditional dance.',
     highlights: ['Temple of the Tooth', 'Botanical Gardens', 'Kandyan Dance Show']
   }
@@ -142,7 +142,15 @@ export default function Destinations({ formatPrice, onSelectTour }) {
           {filteredDestinations.map((dest) => (
             <div key={dest.id} className="destination-card glass-card">
               <div className="card-media">
-                <img src={dest.image} alt={dest.title} className="card-img" loading="lazy" decoding="async" />
+                <img 
+                  src={dest.image} 
+                  alt={dest.title} 
+                  className="card-img" 
+                  width={380} 
+                  height={230} 
+                  loading="lazy" 
+                  decoding="async" 
+                />
                 <span className="card-badge glass-pill">{dest.badge}</span>
                 <span className="card-rating glass-pill">
                   <StarIcon size={13} color="var(--brand-gold)" /> {dest.rating}
