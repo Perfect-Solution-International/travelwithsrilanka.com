@@ -78,27 +78,27 @@ export default function TripCalculator({ formatPrice, onRequestQuote }) {
                 <span className="perk-icon">
                   <BoltIcon size={20} color="var(--brand-gold)" />
                 </span>
-                <div>
-                  <strong>Instant Quotation</strong>
-                  <small style={{ color: 'var(--text-secondary)' }}>Transparent calculations with zero surprise fees</small>
+                <div className="perk-content">
+                  <strong className="perk-title">Instant Quotation</strong>
+                  <span className="perk-desc">Transparent calculations with zero surprise fees</span>
                 </div>
               </div>
               <div className="perk-item">
                 <span className="perk-icon">
                   <CompassIcon size={20} color="var(--brand-gold)" />
                 </span>
-                <div>
-                  <strong>Flexibility Guaranteed</strong>
-                  <small style={{ color: 'var(--text-secondary)' }}>Every itinerary can be tweaked by our travel specialists</small>
+                <div className="perk-content">
+                  <strong className="perk-title">Flexibility Guaranteed</strong>
+                  <span className="perk-desc">Every itinerary can be tweaked by our travel specialists</span>
                 </div>
               </div>
               <div className="perk-item">
                 <span className="perk-icon">
                   <WhatsAppIcon size={20} color="var(--brand-green-accent)" />
                 </span>
-                <div>
-                  <strong>Direct WhatsApp Support</strong>
-                  <small style={{ color: 'var(--text-secondary)' }}>Chat with your personal itinerary architect</small>
+                <div className="perk-content">
+                  <strong className="perk-title">Direct WhatsApp Support</strong>
+                  <span className="perk-desc">Chat with your personal itinerary architect</span>
                 </div>
               </div>
             </div>

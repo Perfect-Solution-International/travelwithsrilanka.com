@@ -18,7 +18,7 @@ export default function Footer() {
         {/* Brand Column */}
         <div>
           <div className="footer-logo-wrap">
-            <Link href="/" aria-label="Travel with Sri Lanka">
+            <Link href="/" aria-label="Travel with Sri Lanka" className="footer-logo-link">
               <img 
                 src="/logo-transparent.png?v=9" 
                 alt="Travel with Sri Lanka Logo" 
@@ -31,11 +31,11 @@ export default function Footer() {
                 }}
               />
             </Link>
-            <div>
-              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.25rem', fontWeight: 800, display: 'block' }}>
+            <div className="footer-brand-text">
+              <span className="footer-brand-title">
                 <span className="brand-light-blue">TRAVEL WITH</span> <span className="highlight-gold">SRI LANKA</span>
               </span>
-              <span style={{ fontSize: '0.62rem', letterSpacing: '0.12em', color: 'var(--brand-gold)' }}>
+              <span className="footer-brand-subtitle">
                 BY HOBBY &amp; TOURS · LUXURY EXPEDITIONS
               </span>
             </div>

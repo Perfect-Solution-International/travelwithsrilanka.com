@@ -35,6 +35,16 @@ export default function TravelerProtectionPage() {
 
       {/* Page Hero Header */}
       <section className="page-hero">
+        <div className="page-hero-backdrop">
+          <img 
+            src="/images/tea-trails-villa.jpg" 
+            alt="Guest Sanctuary and Peace of Mind" 
+            className="page-hero-bg-img"
+            fetchPriority="high"
+            decoding="async"
+          />
+          <div className="page-hero-gradient"></div>
+        </div>
         <div className="container page-hero-inner">
           <div className="page-breadcrumbs">
             <Link href="/">Home</Link>

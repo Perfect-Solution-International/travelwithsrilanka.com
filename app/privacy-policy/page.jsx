@@ -12,6 +12,16 @@ export default function PrivacyPolicyPage() {
 
       {/* Page Hero Header */}
       <section className="page-hero">
+        <div className="page-hero-backdrop">
+          <img 
+            src="/images/kandy-heritage.jpg" 
+            alt="Client Trust and Confidentiality" 
+            className="page-hero-bg-img"
+            fetchPriority="high"
+            decoding="async"
+          />
+          <div className="page-hero-gradient"></div>
+        </div>
         <div className="container page-hero-inner">
           <div className="page-breadcrumbs">
             <Link href="/">Home</Link>

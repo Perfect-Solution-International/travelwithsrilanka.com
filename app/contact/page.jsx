@@ -224,6 +224,16 @@ export default function ContactPage() {
 
       {/* Page Hero Header */}
       <section className="page-hero">
+        <div className="page-hero-backdrop">
+          <img 
+            src="/images/bentota-beach.jpg" 
+            alt="Tranquil Ceylon Coastal Sanctuary" 
+            className="page-hero-bg-img"
+            fetchPriority="high"
+            decoding="async"
+          />
+          <div className="page-hero-gradient"></div>
+        </div>
         <div className="container page-hero-inner">
           <div className="page-breadcrumbs">
             <Link href="/">Home</Link>

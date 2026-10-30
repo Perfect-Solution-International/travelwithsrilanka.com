@@ -14,7 +14,7 @@ const PACKAGES_DATA = [
     title: 'The Grand Ceylon Odyssey',
     duration: '10 Days / 9 Nights',
     basePrice: 1350,
-    popular: true,
+    popular: false,
     image: 'https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&w=900&q=80',
     subtitle: 'The definitive round-island private expedition covering culture, misty tea hills, wildlife safaris, and secluded beaches.',
     features: [
@@ -142,6 +142,16 @@ export default function PackagesPage() {
 
       {/* Page Hero Header */}
       <section className="page-hero">
+        <div className="page-hero-backdrop">
+          <img 
+            src="/images/tea-trails-villa.jpg" 
+            alt="Misty Ceylon Tea Trails and Heritage Bungalows" 
+            className="page-hero-bg-img"
+            fetchPriority="high"
+            decoding="async"
+          />
+          <div className="page-hero-gradient"></div>
+        </div>
         <div className="container page-hero-inner">
           <div className="page-breadcrumbs">
             <Link href="/">Home</Link>

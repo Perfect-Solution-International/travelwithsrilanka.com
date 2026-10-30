@@ -9,7 +9,7 @@ export default function Packages({ formatPrice, onSelectTour }) {
       title: 'The Grand Ceylon Odyssey',
       duration: '10 Days / 9 Nights',
       basePrice: 1350,
-      popular: true,
+      popular: false,
       subtitle: 'The definitive round-island private expedition covering culture, misty tea hills, safaris, and beaches.',
       features: [
         'Private Chauffeur-Guide throughout trip in luxury AC SUV',
