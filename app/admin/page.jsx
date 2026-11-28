@@ -12,8 +12,10 @@ import {
   SearchIcon,
   CloseIcon,
   CompassIcon,
-  AlertCircleIcon
+  AlertCircleIcon,
+  SparkleIcon
 } from '@/components/Icons';
+import { AdminPackagesTab, AdminBlogsTab, AdminGalleryTab } from '@/components/AdminContentManager';
 
 export default function AdminPortalPage() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
@@ -407,6 +409,33 @@ export default function AdminPortalPage() {
           </button>
           <button 
             type="button" 
+            className={`admin-tab-btn ${activeTab === 'packages' ? 'active' : ''}`}
+            onClick={() => setActiveTab('packages')}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+          >
+            <DiamondIcon size={14} color="currentColor" />
+            <span>Tour Packages</span>
+          </button>
+          <button 
+            type="button" 
+            className={`admin-tab-btn ${activeTab === 'blogs' ? 'active' : ''}`}
+            onClick={() => setActiveTab('blogs')}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+          >
+            <SparkleIcon size={14} color="currentColor" />
+            <span>Blog</span>
+          </button>
+          <button 
+            type="button" 
+            className={`admin-tab-btn ${activeTab === 'gallery' ? 'active' : ''}`}
+            onClick={() => setActiveTab('gallery')}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+          >
+            <CompassIcon size={14} color="currentColor" />
+            <span>Photos &amp; Reels</span>
+          </button>
+          <button 
+            type="button" 
             className={`admin-tab-btn ${activeTab === 'settings' ? 'active' : ''}`}
             onClick={() => setActiveTab('settings')}
             style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -749,6 +778,15 @@ export default function AdminPortalPage() {
             </div>
           </div>
         )}
+
+        {/* TAB 3B: TOUR PACKAGES */}
+        {activeTab === 'packages' && <AdminPackagesTab showToast={showToast} />}
+
+        {/* TAB 3C: BLOG */}
+        {activeTab === 'blogs' && <AdminBlogsTab showToast={showToast} />}
+
+        {/* TAB 3D: PHOTOS & REELS */}
+        {activeTab === 'gallery' && <AdminGalleryTab showToast={showToast} />}
 
         {/* TAB 4: SECURITY & SETTINGS */}
         {activeTab === 'settings' && (

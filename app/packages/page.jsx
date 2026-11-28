@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -121,13 +121,25 @@ const PACKAGES_DATA = [
 ];
 
 export default function PackagesPage() {
+  const [packagesList, setPackagesList] = useState(PACKAGES_DATA);
   const [filter, setFilter] = useState('all');
   const [selectedTour, setSelectedTour] = useState(null);
   const [toast, setToast] = useState(null);
 
+  useEffect(() => {
+    fetch('/api/packages')
+      .then((res) => res.json())
+      .then((data) => {
+        if (data.success && Array.isArray(data.packages) && data.packages.length > 0) {
+          setPackagesList(data.packages);
+        }
+      })
+      .catch(() => {});
+  }, []);
+
   const filteredPackages = filter === 'all'
-    ? PACKAGES_DATA
-    : PACKAGES_DATA.filter(pkg => pkg.category === filter);
+    ? packagesList
+    : packagesList.filter(pkg => pkg.category === filter);
 
   const showToast = (msg) => {
     setToast(msg);
@@ -173,7 +185,7 @@ export default function PackagesPage() {
               className={`filter-btn ${filter === 'all' ? 'active' : ''}`}
               onClick={() => setFilter('all')}
             >
-              All Packages ({PACKAGES_DATA.length})
+              All Packages ({packagesList.length})
             </button>
             <button 
               type="button" 

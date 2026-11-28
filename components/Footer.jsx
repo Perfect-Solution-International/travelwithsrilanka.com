@@ -92,6 +92,8 @@ export default function Footer() {
             <li><Link href="/packages">Wildlife &amp; Leopard Safari (6 Days)</Link></li>
             <li><Link href="/packages">Honeymoon &amp; Luxury Villas (7 Days)</Link></li>
             <li><Link href="/trip-planner">Customized Itinerary Planner</Link></li>
+            <li><Link href="/blog">Sri Lanka Travel Blog</Link></li>
+            <li><Link href="/gallery">Photos &amp; Reels Gallery</Link></li>
             <li><Link href="/why-us">Why Travel With Us</Link></li>
             <li><Link href="/reviews">Traveler Reviews</Link></li>
           </ul>

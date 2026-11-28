@@ -1,4 +1,5 @@
 import './globals.css';
+import WhatsAppButton from '@/components/WhatsAppButton';
 
 export const metadata = {
   title: 'Travel with Sri Lanka | by Hobby & Tours | Luxury Expeditions',
@@ -14,6 +15,7 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         {children}
+        <WhatsAppButton />
       </body>
     </html>
   );

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "gal-1795852302764",
+    "type": "photo",
+    "title": "Nine Arch",
+    "location": "Sri Lanka",
+    "mediaUrl": "/uploads/gallery/1795852290921-83pnni.webp",
+    "caption": "Ella,",
+    "published": true,
+    "createdAt": "2026-11-28T07:51:42.764Z"
+  },
+  {
+    "id": "gal-sigiriya-1",
+    "type": "photo",
+    "title": "Golden Hour Over Sigiriya Lion Rock",
+    "location": "Sigiriya, Cultural Triangle",
+    "mediaUrl": "/images/sigiriya-rock.jpg",
+    "caption": "Morning mist clearing over the 5th-century UNESCO rock fortress.",
+    "published": true,
+    "createdAt": "2026-11-12T08:00:00.000Z"
+  },
+  {
+    "id": "gal-ella-1",
+    "type": "photo",
+    "title": "Nine Arch Bridge in the Mist",
+    "location": "Ella, Hill Country",
+    "mediaUrl": "/images/ella-nine-arch.jpg",
+    "caption": "The iconic colonial stone viaduct surrounded by lush tea estates.",
+    "published": true,
+    "createdAt": "2026-11-14T08:00:00.000Z"
+  },
+  {
+    "id": "gal-mirissa-1",
+    "type": "photo",
+    "title": "Coconut Tree Hill Sunset",
+    "location": "Mirissa, Southern Coast",
+    "mediaUrl": "/images/mirissa-beach.jpg",
+    "caption": "Turquoise Indian Ocean swells along Sri Lanka's southern bays.",
+    "published": true,
+    "createdAt": "2026-11-16T08:00:00.000Z"
+  }
+]

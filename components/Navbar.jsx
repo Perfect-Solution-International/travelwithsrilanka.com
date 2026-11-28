@@ -324,6 +324,8 @@ export default function Navbar() {
     { href: '/destinations', label: 'Destinations' },
     { href: '/packages', label: 'Packages' },
     { href: '/trip-planner', label: 'Trip Planner' },
+    { href: '/blog', label: 'Blog' },
+    { href: '/gallery', label: 'Gallery' },
     { href: '/why-us', label: 'Why Us' },
     { href: '/reviews', label: 'Reviews' },
     { href: '/contact', label: 'Contact' },
