@@ -334,7 +334,7 @@ export default function AdminPortalPage() {
   // 3. Authenticated Admin Dashboard
   return (
     <div className="admin-portal-wrapper">
-      <div className="container" style={{ maxWidth: '1240px' }}>
+      <div className="container" style={{ maxWidth: '1380px' }}>
         {/* Top Header Bar */}
         <header className="admin-top-bar glass-panel">
           <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
@@ -378,72 +378,73 @@ export default function AdminPortalPage() {
           </div>
         </header>
 
-        {/* Admin Navigation Tabs */}
-        <div className="admin-nav-tabs">
-          <button 
-            type="button" 
-            className={`admin-tab-btn ${activeTab === 'overview' ? 'active' : ''}`}
-            onClick={() => setActiveTab('overview')}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-          >
-            <CompassIcon size={14} color="currentColor" />
-            <span>Overview</span>
-          </button>
-          <button 
-            type="button" 
-            className={`admin-tab-btn ${activeTab === 'inquiries' ? 'active' : ''}`}
-            onClick={() => setActiveTab('inquiries')}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-          >
-            <MailIcon size={14} color="currentColor" />
-            <span>Inquiries &amp; Bookings ({inquiries.length})</span>
-          </button>
-          <button 
-            type="button" 
-            className={`admin-tab-btn ${activeTab === 'reviews' ? 'active' : ''}`}
-            onClick={() => setActiveTab('reviews')}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-          >
-            <StarIcon size={14} color="currentColor" />
-            <span>Reviews ({reviews.length})</span>
-          </button>
-          <button 
-            type="button" 
-            className={`admin-tab-btn ${activeTab === 'packages' ? 'active' : ''}`}
-            onClick={() => setActiveTab('packages')}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-          >
-            <DiamondIcon size={14} color="currentColor" />
-            <span>Tour Packages</span>
-          </button>
-          <button 
-            type="button" 
-            className={`admin-tab-btn ${activeTab === 'blogs' ? 'active' : ''}`}
-            onClick={() => setActiveTab('blogs')}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-          >
-            <SparkleIcon size={14} color="currentColor" />
-            <span>Blog</span>
-          </button>
-          <button 
-            type="button" 
-            className={`admin-tab-btn ${activeTab === 'gallery' ? 'active' : ''}`}
-            onClick={() => setActiveTab('gallery')}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-          >
-            <CompassIcon size={14} color="currentColor" />
-            <span>Photos &amp; Reels</span>
-          </button>
-          <button 
-            type="button" 
-            className={`admin-tab-btn ${activeTab === 'settings' ? 'active' : ''}`}
-            onClick={() => setActiveTab('settings')}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-          >
-            <ShieldIcon size={14} color="currentColor" />
-            <span>Security &amp; Settings</span>
-          </button>
-        </div>
+        {/* Admin Workspace: Left Sidebar + Main Content */}
+        <div className="admin-workspace-layout">
+          <aside className="admin-sidebar glass-panel" aria-label="Admin Navigation">
+            <div style={{ fontSize: '0.72rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: 'var(--text-muted)', padding: '4px 10px 10px' }}>
+              Navigation
+            </div>
+            <nav className="admin-nav-tabs">
+              <button 
+                type="button" 
+                className={`admin-tab-btn ${activeTab === 'overview' ? 'active' : ''}`}
+                onClick={() => setActiveTab('overview')}
+              >
+                <CompassIcon size={15} color="currentColor" />
+                <span>Overview</span>
+              </button>
+              <button 
+                type="button" 
+                className={`admin-tab-btn ${activeTab === 'inquiries' ? 'active' : ''}`}
+                onClick={() => setActiveTab('inquiries')}
+              >
+                <MailIcon size={15} color="currentColor" />
+                <span>Inquiries ({inquiries.length})</span>
+              </button>
+              <button 
+                type="button" 
+                className={`admin-tab-btn ${activeTab === 'reviews' ? 'active' : ''}`}
+                onClick={() => setActiveTab('reviews')}
+              >
+                <StarIcon size={15} color="currentColor" />
+                <span>Reviews ({reviews.length})</span>
+              </button>
+              <button 
+                type="button" 
+                className={`admin-tab-btn ${activeTab === 'packages' ? 'active' : ''}`}
+                onClick={() => setActiveTab('packages')}
+              >
+                <DiamondIcon size={15} color="currentColor" />
+                <span>Tour Packages</span>
+              </button>
+              <button 
+                type="button" 
+                className={`admin-tab-btn ${activeTab === 'blogs' ? 'active' : ''}`}
+                onClick={() => setActiveTab('blogs')}
+              >
+                <SparkleIcon size={15} color="currentColor" />
+                <span>Blog</span>
+              </button>
+              <button 
+                type="button" 
+                className={`admin-tab-btn ${activeTab === 'gallery' ? 'active' : ''}`}
+                onClick={() => setActiveTab('gallery')}
+              >
+                <CompassIcon size={15} color="currentColor" />
+                <span>Photos &amp; Reels</span>
+              </button>
+              <button 
+                type="button" 
+                className={`admin-tab-btn ${activeTab === 'settings' ? 'active' : ''}`}
+                onClick={() => setActiveTab('settings')}
+              >
+                <ShieldIcon size={15} color="currentColor" />
+                <span>Security &amp; Settings</span>
+              </button>
+            </nav>
+          </aside>
+
+          <div className="admin-main-content">
 
         {/* TAB 1: OVERVIEW METRICS */}
         {activeTab === 'overview' && (
@@ -865,6 +866,8 @@ export default function AdminPortalPage() {
             </div>
           </div>
         )}
+          </div>
+        </div>
 
         {/* Selected Inquiry Modal */}
         {selectedInquiry && (
