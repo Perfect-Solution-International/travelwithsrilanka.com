@@ -15,9 +15,7 @@ export async function GET() {
     return new Response(fileBuffer, {
       headers: {
         'Content-Type': 'image/png',
-        'Cache-Control': 'no-cache, no-store, must-revalidate',
-        'Pragma': 'no-cache',
-        'Expires': '0',
+        'Cache-Control': 'public, max-age=86400, stale-while-revalidate=604800',
       },
     });
   }

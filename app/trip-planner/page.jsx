@@ -23,7 +23,7 @@ export default function TripPlannerPage() {
     setInquiryPackage(`Custom Plan (${quoteData.days} Days / ${quoteData.travelers} Guests)`);
     const notesEl = document.getElementById('book-notes');
     if (notesEl) {
-      notesEl.value = `Custom Calculation: ${quoteData.days} Days for ${quoteData.travelers} traveler(s). Accommodation Tier: ${quoteData.hotelTier.toUpperCase()}. Vehicle Fleet: ${quoteData.vehicle.toUpperCase()}. Estimated Total: ${formatPrice(quoteData.grandTotalUSD)} (${formatPrice(quoteData.perPersonUSD)}/person).`;
+      notesEl.value = `Custom Plan: ${quoteData.days} Days for ${quoteData.travelers} traveler(s). Accommodation Tier: ${quoteData.hotelTier.toUpperCase()}. Vehicle Fleet: ${quoteData.vehicle.toUpperCase()}.`;
     }
     const bookingSec = document.getElementById('booking-section');
     if (bookingSec) {

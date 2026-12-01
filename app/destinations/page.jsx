@@ -238,10 +238,9 @@ export default function DestinationsPage() {
                   </div>
 
                   <div className="card-footer">
-                    <div className="price-wrap">
-                      <span className="price-label">Starting from</span>
-                      <span className="price-val">{formatPrice(dest.basePrice)}</span>
-                    </div>
+                    <span style={{ fontSize: '0.82rem', fontWeight: 600, color: '#34d399' }}>
+                      Private Bespoke Tour
+                    </span>
                     <button 
                       type="button" 
                       className="btn-solid-outline"

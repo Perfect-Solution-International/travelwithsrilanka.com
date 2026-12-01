@@ -152,7 +152,7 @@ export function AdminPackagesTab({ showToast }) {
   };
 
   return (
-    <div style={{ display: 'grid', gridTemplateColumns: 'minmax(300px, 430px) 1fr', gap: '24px', alignItems: 'start' }}>
+    <div className="admin-cms-grid">
       {/* Left: Add / Edit Form */}
       <div className="glass-panel" style={{ padding: '24px', borderRadius: '18px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px' }}>
@@ -481,7 +481,7 @@ export function AdminBlogsTab({ showToast }) {
   };
 
   return (
-    <div style={{ display: 'grid', gridTemplateColumns: 'minmax(300px, 470px) 1fr', gap: '24px', alignItems: 'start' }}>
+    <div className="admin-cms-grid">
       <div className="glass-panel" style={{ padding: '24px', borderRadius: '18px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '16px' }}>
           <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.15rem', margin: 0 }}>
@@ -752,7 +752,7 @@ export function AdminGalleryTab({ showToast }) {
   };
 
   return (
-    <div style={{ display: 'grid', gridTemplateColumns: 'minmax(300px, 420px) 1fr', gap: '24px', alignItems: 'start' }}>
+    <div className="admin-cms-grid">
       <div className="glass-panel" style={{ padding: '24px', borderRadius: '18px' }}>
         <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.15rem', marginBottom: '16px' }}>
           Add Photo or Travel Reel

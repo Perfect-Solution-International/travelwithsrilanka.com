@@ -101,11 +101,6 @@ export default function Packages({ formatPrice, onSelectTour }) {
                 <span className="pkg-duration glass-pill">{pkg.duration}</span>
                 <h3 className="pkg-title">{pkg.title}</h3>
                 <p className="pkg-subtitle">{pkg.subtitle}</p>
-
-                <div className="pkg-price-banner">
-                  <div className="pkg-price-value">{formatPrice(pkg.basePrice)}</div>
-                  <div className="pkg-price-caption">per person / all-inclusive private tour</div>
-                </div>
               </div>
 
               <ul className="pkg-features">

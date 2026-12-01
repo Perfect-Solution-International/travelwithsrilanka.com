@@ -67,10 +67,10 @@ export default function TripCalculator({ formatPrice, onRequestQuote }) {
           <div>
             <div className="section-tag glass-pill">Live Interactive Tool</div>
             <h2 className="planner-title">
-              Build Your Dream <span className="highlight-green">Tour Estimate</span>
+              Build Your Dream <span className="highlight-green">Custom Tour</span>
             </h2>
             <p style={{ color: 'var(--text-secondary)', marginBottom: '24px' }}>
-              Want something uniquely yours? Customize duration, hotel tier, vehicle type, and experiences to see an instantaneous estimated quote in real-time.
+              Want something uniquely yours? Customize your duration, hotel tier, vehicle type, and curated experiences—our specialists will prepare a tailored private itinerary for you.
             </p>
 
             <div className="planner-perks">
@@ -79,8 +79,8 @@ export default function TripCalculator({ formatPrice, onRequestQuote }) {
                   <BoltIcon size={20} color="var(--brand-gold)" />
                 </span>
                 <div className="perk-content">
-                  <strong className="perk-title">Instant Quotation</strong>
-                  <span className="perk-desc">Transparent calculations with zero surprise fees</span>
+                  <strong className="perk-title">Personalized Quotation</strong>
+                  <span className="perk-desc">Tailored to your travel dates and accommodation style</span>
                 </div>
               </div>
               <div className="perk-item">
@@ -223,7 +223,7 @@ export default function TripCalculator({ formatPrice, onRequestQuote }) {
                     checked={addons.safari}
                     onChange={() => handleToggleAddon('safari')}
                   />
-                  <span>Yala 4x4 Safari (+ $85/p)</span>
+                  <span>Yala 4x4 Safari</span>
                 </label>
                 <label className="glass-checkbox">
                   <input 
@@ -231,7 +231,7 @@ export default function TripCalculator({ formatPrice, onRequestQuote }) {
                     checked={addons.train}
                     onChange={() => handleToggleAddon('train')}
                   />
-                  <span>Scenic Train (+ $35/p)</span>
+                  <span>Scenic Mountain Train</span>
                 </label>
                 <label className="glass-checkbox">
                   <input 
@@ -239,7 +239,7 @@ export default function TripCalculator({ formatPrice, onRequestQuote }) {
                     checked={addons.whale}
                     onChange={() => handleToggleAddon('whale')}
                   />
-                  <span>Blue Whale (+ $65/p)</span>
+                  <span>Mirissa Blue Whale Cruise</span>
                 </label>
                 <label className="glass-checkbox">
                   <input 
@@ -247,7 +247,7 @@ export default function TripCalculator({ formatPrice, onRequestQuote }) {
                     checked={addons.spa}
                     onChange={() => handleToggleAddon('spa')}
                   />
-                  <span>Ayurvedic Spa (+ $70/p)</span>
+                  <span>Ayurvedic Spa Ritual</span>
                 </label>
               </div>
             </div>
@@ -257,15 +257,19 @@ export default function TripCalculator({ formatPrice, onRequestQuote }) {
               <div className="calc-cost-breakdown">
                 <div>
                   <span style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', textTransform: 'uppercase' }}>
-                    Estimated Total:
+                    Your Tailored Plan:
                   </span>
-                  <div className="res-grand-total">{formatPrice(grandTotalUSD)}</div>
+                  <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-primary)', marginTop: '4px' }}>
+                    {days} Days · {travelers} {travelers === 1 ? 'Traveler' : 'Travelers'}
+                  </div>
                 </div>
-                <div style={{ textAlign: 'right' }}>
+                <div className="res-per-person-wrap" style={{ textAlign: 'right' }}>
                   <span style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', textTransform: 'uppercase' }}>
-                    Per Traveler:
+                    Pricing:
                   </span>
-                  <div className="res-pp">{formatPrice(perPersonUSD)} / person</div>
+                  <div className="res-pp" style={{ color: '#34d399', fontWeight: 700 }}>
+                    Custom Private Quote
+                  </div>
                 </div>
               </div>
 

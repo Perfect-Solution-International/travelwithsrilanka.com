@@ -1,5 +1,20 @@
 import './globals.css';
+import { Outfit, Plus_Jakarta_Sans } from 'next/font/google';
 import WhatsAppButton from '@/components/WhatsAppButton';
+
+const outfit = Outfit({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-outfit',
+  display: 'swap',
+});
+
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-jakarta',
+  display: 'swap',
+});
 
 export const metadata = {
   title: 'Travel with Sri Lanka | by Hobby & Tours | Luxury Expeditions',
@@ -9,7 +24,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" data-theme="dark">
+    <html lang="en" data-theme="dark" className={`${outfit.variable} ${jakarta.variable}`}>
       <head>
         <link rel="icon" href="/api/logo" type="image/png" />
       </head>

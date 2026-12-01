@@ -241,11 +241,6 @@ export default function PackagesPage() {
                   <span className="pkg-duration glass-pill">{pkg.duration}</span>
                   <h2 className="pkg-title">{pkg.title}</h2>
                   <p className="pkg-subtitle">{pkg.subtitle}</p>
-
-                  <div className="pkg-price-banner">
-                    <div className="pkg-price-value">{formatPrice(pkg.basePrice)}</div>
-                    <div className="pkg-price-caption">per traveler / all-inclusive private tour</div>
-                  </div>
                 </div>
 
                 <ul className="pkg-features">
