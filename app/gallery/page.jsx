@@ -49,9 +49,9 @@ export default function GalleryPage() {
         <div className="container">
           <div style={{ display: 'flex', justifyContent: 'center', gap: '10px', marginBottom: '34px', flexWrap: 'wrap' }}>
             {[
-              { id: 'all', label: `All Moments (${items.length})` },
-              { id: 'photo', label: `Photos (${items.filter((i) => i.type === 'photo').length})` },
-              { id: 'reel', label: `Reels (${items.filter((i) => i.type === 'reel').length})` },
+              { id: 'all', label: 'All Moments' },
+              { id: 'photo', label: 'Photos' },
+              { id: 'reel', label: 'Reels' },
             ].map((tab) => (
               <button
                 key={tab.id}
