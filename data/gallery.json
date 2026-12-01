@@ -24,7 +24,7 @@
     "type": "photo",
     "title": "Golden Hour Over Sigiriya Lion Rock",
     "location": "Sigiriya, Cultural Triangle",
-    "mediaUrl": "/images/sigiriya-rock.jpg",
+    "mediaUrl": "/images/sigiriya-rock.webp",
     "caption": "Morning mist clearing over the 5th-century UNESCO rock fortress.",
     "published": true,
     "createdAt": "2026-11-12T08:00:00.000Z"
@@ -34,7 +34,7 @@
     "type": "photo",
     "title": "Nine Arch Bridge in the Mist",
     "location": "Ella, Hill Country",
-    "mediaUrl": "/images/ella-nine-arch.jpg",
+    "mediaUrl": "/images/ella-nine-arch.webp",
     "caption": "The iconic colonial stone viaduct surrounded by lush tea estates.",
     "published": true,
     "createdAt": "2026-11-14T08:00:00.000Z"
@@ -44,7 +44,7 @@
     "type": "photo",
     "title": "Coconut Tree Hill Sunset",
     "location": "Mirissa, Southern Coast",
-    "mediaUrl": "/images/mirissa-beach.jpg",
+    "mediaUrl": "/images/mirissa-beach.webp",
     "caption": "Turquoise Indian Ocean swells along Sri Lanka's southern bays.",
     "published": true,
     "createdAt": "2026-11-16T08:00:00.000Z"

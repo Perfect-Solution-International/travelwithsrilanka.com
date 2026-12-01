@@ -14,7 +14,7 @@ export default function PrivacyPolicyPage() {
       <section className="page-hero">
         <div className="page-hero-backdrop">
           <img 
-            src="/images/kandy-heritage.jpg" 
+            src="/images/kandy-heritage.webp" 
             alt="Client Trust and Confidentiality" 
             className="page-hero-bg-img"
             fetchPriority="high"

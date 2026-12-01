@@ -107,7 +107,7 @@ export default function ReviewsPage() {
       <section className="page-hero">
         <div className="page-hero-backdrop">
           <img 
-            src="/images/mirissa-beach.jpg" 
+            src="/images/mirissa-beach.webp" 
             alt="Traveler Memories along the Golden South Coast of Sri Lanka" 
             className="page-hero-bg-img"
             fetchPriority="high"

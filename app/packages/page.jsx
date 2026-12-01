@@ -156,7 +156,7 @@ export default function PackagesPage() {
       <section className="page-hero">
         <div className="page-hero-backdrop">
           <img 
-            src="/images/tea-trails-villa.jpg" 
+            src="/images/tea-trails-villa.webp" 
             alt="Misty Ceylon Tea Trails and Heritage Bungalows" 
             className="page-hero-bg-img"
             fetchPriority="high"

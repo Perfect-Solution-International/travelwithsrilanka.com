@@ -14,7 +14,7 @@ export default function TermsConditionsPage() {
       <section className="page-hero">
         <div className="page-hero-backdrop">
           <img 
-            src="/images/kandy-heritage.jpg" 
+            src="/images/kandy-heritage.webp" 
             alt="Transparent Agreement and Heritage" 
             className="page-hero-bg-img"
             fetchPriority="high"

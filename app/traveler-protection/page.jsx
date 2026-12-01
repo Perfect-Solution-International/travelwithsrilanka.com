@@ -37,7 +37,7 @@ export default function TravelerProtectionPage() {
       <section className="page-hero">
         <div className="page-hero-backdrop">
           <img 
-            src="/images/tea-trails-villa.jpg" 
+            src="/images/tea-trails-villa.webp" 
             alt="Guest Sanctuary and Peace of Mind" 
             className="page-hero-bg-img"
             fetchPriority="high"

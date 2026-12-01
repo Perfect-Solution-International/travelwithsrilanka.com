@@ -130,7 +130,7 @@ export default function DestinationsPage() {
       <section className="page-hero">
         <div className="page-hero-backdrop">
           <img 
-            src="/images/sigiriya-rock.jpg" 
+            src="/images/sigiriya-rock.webp" 
             alt="Sigiriya Rock Fortress UNESCO Citadel" 
             className="page-hero-bg-img"
             fetchPriority="high"

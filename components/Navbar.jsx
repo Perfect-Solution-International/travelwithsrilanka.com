@@ -78,7 +78,7 @@ const searchDataset = [
     desc: 'Iconic mountain viaduct, lush tea slopes, Little Adam’s Peak & misty hiking trails.',
     href: '/destinations#ella',
     badge: 'Highlands · Peak',
-    image: '/images/ella-nine-arch.jpg',
+    image: '/images/ella-nine-arch-card.webp',
     keywords: ['destination', 'destinations', 'ella', 'nine arch bridge', 'little adams peak', 'demodara', 'ravana falls', 'mountains', 'hiking', 'viewpoint', 'tea country']
   },
   {
@@ -88,7 +88,7 @@ const searchDataset = [
     desc: 'Ancient 5th-century UNESCO citadel in the sky, royal water gardens & lion paw staircase.',
     href: '/destinations#sigiriya',
     badge: 'UNESCO Citadel',
-    image: '/images/sigiriya-rock.jpg',
+    image: '/images/sigiriya-rock-card.webp',
     keywords: ['destination', 'destinations', 'sigiriya', 'lion rock', 'citadel', 'frescoes', 'kashyapa', 'cultural triangle', 'history', 'ruins']
   },
   {
@@ -98,7 +98,7 @@ const searchDataset = [
     desc: 'Ethical blue whale watching, palm tree hills, secret beaches & surfing breaks.',
     href: '/destinations#mirissa',
     badge: 'Turquoise Coast',
-    image: '/images/mirissa-beach.jpg',
+    image: '/images/mirissa-beach-card.webp',
     keywords: ['destination', 'destinations', 'mirissa', 'whale watching', 'coconut tree hill', 'beaches', 'surfing', 'south coast', 'ocean', 'turtles']
   },
   {
@@ -108,7 +108,7 @@ const searchDataset = [
     desc: 'World’s highest leopard density safari, wild Asian elephants, sloth bears & coastal lagoons.',
     href: '/destinations#yala',
     badge: 'Wildlife Sanctuary',
-    image: '/images/yala-safari.jpg',
+    image: '/images/yala-safari-card.webp',
     keywords: ['destination', 'destinations', 'yala', 'safari', 'leopard', 'elephant', 'sloth bear', 'national park', 'wildlife', 'jeep safari']
   },
   {
@@ -118,7 +118,7 @@ const searchDataset = [
     desc: 'Little England misty highlands, colonial estates, Lake Gregory & Horton Plains World\'s End.',
     href: '/destinations#nuwara-eliya',
     badge: 'Little England',
-    image: '/images/nuwara-eliya.jpg',
+    image: '/images/nuwara-eliya-card.webp',
     keywords: ['destination', 'destinations', 'nuwara eliya', 'little england', 'tea trails', 'lake gregory', 'horton plains', 'waterfalls', 'colonial']
   },
   {
@@ -128,7 +128,7 @@ const searchDataset = [
     desc: 'Sacred relic sanctuary, royal botanical gardens, traditional Kandyan dance & lake promenade.',
     href: '/destinations#kandy',
     badge: 'Sacred Hill Capital',
-    image: '/images/kandy-heritage.jpg',
+    image: '/images/kandy-heritage-card.webp',
     keywords: ['destination', 'destinations', 'kandy', 'temple of the tooth', 'dalada maligawa', 'peradeniya', 'botanical gardens', 'culture', 'lake']
   },
   {
@@ -138,7 +138,7 @@ const searchDataset = [
     desc: 'Golden lagoon sands, water sports hub & Madu river mangrove boat safari.',
     href: '/destinations#bentota',
     badge: 'Golden Riviera',
-    image: '/images/bentota-beach.jpg',
+    image: '/images/bentota-beach-card.webp',
     keywords: ['destination', 'destinations', 'bentota', 'beach', 'water sports', 'madu river', 'mangrove', 'cinnamon island', 'resort']
   },
   {
@@ -148,7 +148,7 @@ const searchDataset = [
     desc: 'Timeless luxury in restored colonial planter bungalows overlooking Castlereagh Lake.',
     href: '/destinations#tea-trails',
     badge: 'VIP Bungalows',
-    image: '/images/tea-trails-villa.jpg',
+    image: '/images/tea-trails-villa-card.webp',
     keywords: ['destination', 'destinations', 'hatton', 'tea trails', 'castlereagh lake', 'luxury bungalows', 'planter villa', 'infinity pool']
   },
 
@@ -160,7 +160,7 @@ const searchDataset = [
     desc: '1st-class panoramic observation rail journey through misty pine bridges and cascading waterfalls.',
     href: '/destinations#ella',
     badge: 'Top Experience',
-    image: '/images/ella-nine-arch.jpg',
+    image: '/images/ella-nine-arch-card.webp',
     keywords: ['experience', 'experiences', 'activity', 'activities', 'blue train', 'scenic train', 'kandy to ella', 'railway', 'train ride', 'observation car']
   },
   {
@@ -170,7 +170,7 @@ const searchDataset = [
     desc: 'Customized safari jeeps with veteran wildlife trackers across Yala & Udawalawe reserves.',
     href: '/destinations#yala',
     badge: 'Wildlife Adventure',
-    image: '/images/yala-safari.jpg',
+    image: '/images/yala-safari-card.webp',
     keywords: ['experience', 'experiences', 'activity', 'activities', 'safari', 'game drive', '4x4', 'leopard tracking', 'elephant gathering', 'wildlife tour']
   },
   {
@@ -180,7 +180,7 @@ const searchDataset = [
     desc: 'Morning catamaran cruise offshore to encounter the world’s largest mammals and playful dolphins.',
     href: '/destinations#mirissa',
     badge: 'Marine Safari',
-    image: '/images/mirissa-beach.jpg',
+    image: '/images/mirissa-beach-card.webp',
     keywords: ['experience', 'experiences', 'activity', 'activities', 'whale watching', 'blue whale', 'dolphins', 'catamaran', 'boat tour', 'ocean', 'mirissa']
   },
   {
@@ -190,7 +190,7 @@ const searchDataset = [
     desc: 'Hands-on tea plucking with estate artisans followed by private single-origin cupping sessions.',
     href: '/destinations#nuwara-eliya',
     badge: 'Cultural Tasting',
-    image: '/images/nuwara-eliya.jpg',
+    image: '/images/nuwara-eliya-card.webp',
     keywords: ['experience', 'experiences', 'activity', 'activities', 'tea tasting', 'tea plucking', 'factory tour', 'ceylon tea', 'orange pekoe', 'estate experience']
   },
   {
@@ -200,7 +200,7 @@ const searchDataset = [
     desc: 'Glide through 64 mangrove islands, natural fish therapy spa & authentic cinnamon peeling huts.',
     href: '/destinations#bentota',
     badge: 'Eco River Tour',
-    image: '/images/bentota-beach.jpg',
+    image: '/images/bentota-beach-card.webp',
     keywords: ['experience', 'experiences', 'activity', 'activities', 'madu river', 'mangrove safari', 'cinnamon island', 'boat tour', 'bentota', 'fish spa']
   },
 

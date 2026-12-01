@@ -146,8 +146,10 @@ export default function BlogArticlePage() {
             <article className="glass-card" style={{ overflow: 'hidden' }}>
               <div style={{ position: 'relative', maxHeight: '420px', overflow: 'hidden' }}>
                 <img
-                  src={post.coverImage || '/images/ella-nine-arch.jpg'}
+                  src={post.coverImage || '/images/ella-nine-arch.webp'}
                   alt={post.title}
+                  fetchPriority="high"
+                  decoding="async"
                   style={{ width: '100%', height: '380px', objectFit: 'cover' }}
                 />
               </div>

@@ -226,7 +226,7 @@ export default function ContactPage() {
       <section className="page-hero">
         <div className="page-hero-backdrop">
           <img 
-            src="/images/bentota-beach.jpg" 
+            src="/images/bentota-beach.webp" 
             alt="Tranquil Ceylon Coastal Sanctuary" 
             className="page-hero-bg-img"
             fetchPriority="high"

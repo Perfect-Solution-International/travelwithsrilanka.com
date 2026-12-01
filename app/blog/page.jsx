@@ -142,8 +142,10 @@ export default function BlogPage() {
                 >
                   <div style={{ position: 'relative', height: '210px', overflow: 'hidden' }}>
                     <img
-                      src={post.coverImage || '/images/ella-nine-arch.jpg'}
+                      src={post.coverImage || '/images/ella-nine-arch-card.webp'}
                       alt={post.title}
+                      loading="lazy"
+                      decoding="async"
                       style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                     />
                     <span

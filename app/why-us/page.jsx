@@ -83,7 +83,7 @@ export default function WhyUsPage() {
       <section className="page-hero">
         <div className="page-hero-backdrop">
           <img 
-            src="/images/kandy-heritage.jpg" 
+            src="/images/kandy-heritage.webp" 
             alt="Royal Heritage and Ancient Citadels of Ceylon" 
             className="page-hero-bg-img"
             fetchPriority="high"

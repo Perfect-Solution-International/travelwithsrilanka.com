@@ -40,7 +40,7 @@ export default function TripPlannerPage() {
       <section className="page-hero">
         <div className="page-hero-backdrop">
           <img 
-            src="/images/nuwara-eliya.jpg" 
+            src="/images/nuwara-eliya.webp" 
             alt="Scenic Highlands and Hill Country Vistas" 
             className="page-hero-bg-img"
             fetchPriority="high"

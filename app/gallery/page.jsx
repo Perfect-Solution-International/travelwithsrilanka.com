@@ -98,6 +98,8 @@ export default function GalleryPage() {
                         <img
                           src={item.mediaUrl}
                           alt={item.title}
+                          loading="lazy"
+                          decoding="async"
                           style={{ width: '100%', height: '100%', objectFit: 'cover', transition: 'transform 0.35s ease' }}
                         />
                       </div>
