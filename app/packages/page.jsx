@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -14,7 +14,7 @@ const PACKAGES_DATA = [
     title: 'The Grand Ceylon Odyssey',
     duration: '10 Days / 9 Nights',
     basePrice: 1350,
-    popular: true,
+    popular: false,
     image: 'https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&w=900&q=80',
     subtitle: 'The definitive round-island private expedition covering culture, misty tea hills, wildlife safaris, and secluded beaches.',
     features: [
@@ -121,13 +121,25 @@ const PACKAGES_DATA = [
 ];
 
 export default function PackagesPage() {
+  const [packagesList, setPackagesList] = useState(PACKAGES_DATA);
   const [filter, setFilter] = useState('all');
   const [selectedTour, setSelectedTour] = useState(null);
   const [toast, setToast] = useState(null);
 
+  useEffect(() => {
+    fetch('/api/packages')
+      .then((res) => res.json())
+      .then((data) => {
+        if (data.success && Array.isArray(data.packages) && data.packages.length > 0) {
+          setPackagesList(data.packages);
+        }
+      })
+      .catch(() => {});
+  }, []);
+
   const filteredPackages = filter === 'all'
-    ? PACKAGES_DATA
-    : PACKAGES_DATA.filter(pkg => pkg.category === filter);
+    ? packagesList
+    : packagesList.filter(pkg => pkg.category === filter);
 
   const showToast = (msg) => {
     setToast(msg);
@@ -142,6 +154,16 @@ export default function PackagesPage() {
 
       {/* Page Hero Header */}
       <section className="page-hero">
+        <div className="page-hero-backdrop">
+          <img 
+            src="/images/tea-trails-villa.jpg" 
+            alt="Misty Ceylon Tea Trails and Heritage Bungalows" 
+            className="page-hero-bg-img"
+            fetchPriority="high"
+            decoding="async"
+          />
+          <div className="page-hero-gradient"></div>
+        </div>
         <div className="container page-hero-inner">
           <div className="page-breadcrumbs">
             <Link href="/">Home</Link>
@@ -163,7 +185,7 @@ export default function PackagesPage() {
               className={`filter-btn ${filter === 'all' ? 'active' : ''}`}
               onClick={() => setFilter('all')}
             >
-              All Packages ({PACKAGES_DATA.length})
+              All Packages ({packagesList.length})
             </button>
             <button 
               type="button" 
@@ -219,11 +241,6 @@ export default function PackagesPage() {
                   <span className="pkg-duration glass-pill">{pkg.duration}</span>
                   <h2 className="pkg-title">{pkg.title}</h2>
                   <p className="pkg-subtitle">{pkg.subtitle}</p>
-
-                  <div className="pkg-price-banner">
-                    <div className="pkg-price-value">{formatPrice(pkg.basePrice)}</div>
-                    <div className="pkg-price-caption">per traveler / all-inclusive private tour</div>
-                  </div>
                 </div>
 
                 <ul className="pkg-features">

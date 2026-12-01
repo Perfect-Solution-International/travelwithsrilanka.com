@@ -23,7 +23,7 @@ export default function TripPlannerPage() {
     setInquiryPackage(`Custom Plan (${quoteData.days} Days / ${quoteData.travelers} Guests)`);
     const notesEl = document.getElementById('book-notes');
     if (notesEl) {
-      notesEl.value = `Custom Calculation: ${quoteData.days} Days for ${quoteData.travelers} traveler(s). Accommodation Tier: ${quoteData.hotelTier.toUpperCase()}. Vehicle Fleet: ${quoteData.vehicle.toUpperCase()}. Estimated Total: ${formatPrice(quoteData.grandTotalUSD)} (${formatPrice(quoteData.perPersonUSD)}/person).`;
+      notesEl.value = `Custom Plan: ${quoteData.days} Days for ${quoteData.travelers} traveler(s). Accommodation Tier: ${quoteData.hotelTier.toUpperCase()}. Vehicle Fleet: ${quoteData.vehicle.toUpperCase()}.`;
     }
     const bookingSec = document.getElementById('booking-section');
     if (bookingSec) {
@@ -38,6 +38,16 @@ export default function TripPlannerPage() {
 
       {/* Page Hero Header */}
       <section className="page-hero">
+        <div className="page-hero-backdrop">
+          <img 
+            src="/images/nuwara-eliya.jpg" 
+            alt="Scenic Highlands and Hill Country Vistas" 
+            className="page-hero-bg-img"
+            fetchPriority="high"
+            decoding="async"
+          />
+          <div className="page-hero-gradient"></div>
+        </div>
         <div className="container page-hero-inner">
           <div className="page-breadcrumbs">
             <Link href="/">Home</Link>

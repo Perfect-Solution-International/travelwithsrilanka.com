@@ -1,0 +1,130 @@
+[
+  {
+    "id": "grand-odyssey",
+    "category": "long",
+    "title": "The Grand Ceylon Odyssey",
+    "duration": "10 Days / 9 Nights",
+    "basePrice": 1350,
+    "popular": false,
+    "featured": true,
+    "published": true,
+    "image": "https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&w=900&q=80",
+    "subtitle": "The definitive round-island private expedition covering culture, misty tea hills, wildlife safaris, and secluded beaches.",
+    "features": [
+      "Private Chauffeur-Guide throughout trip in luxury AC SUV",
+      "9 Nights in Handpicked Boutique 4-Star & 5-Star Glass Villas",
+      "Daily Artisanal Breakfasts & Selected Gourmet Dinners",
+      "1st Class Scenic Mountain Train Reserved Seats (Kandy to Ella)",
+      "Yala Private 4x4 Safari Jeep with Certified Spotter",
+      "All landmark entry tickets (Sigiriya, Tooth Temple, Dambulla Cave)",
+      "Scenic Ella Rock viewpoint & Nine Arch Bridge private walk",
+      "Galle Dutch Fort UNESCO historic guided heritage tour"
+    ],
+    "createdAt": "2026-01-10T08:00:00.000Z"
+  },
+  {
+    "id": "wild-safari",
+    "category": "wildlife",
+    "title": "Wild Ceylon & Safari Expedition",
+    "duration": "6 Days / 5 Nights",
+    "basePrice": 890,
+    "popular": false,
+    "featured": true,
+    "published": true,
+    "image": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=80",
+    "subtitle": "Immerse yourself in wildlife sanctuaries, tracking leopards, wild elephant herds, and majestic marine giants.",
+    "features": [
+      "3 Distinct Safaris: Yala, Minneriya, and Udawalawe",
+      "Private 4x4 Jeeps with expert wildlife spotters and trackers",
+      "Luxury Safari Tents & Eco-Lodge stays surrounded by nature",
+      "Mirissa Ocean Blue Whale luxury catamaran morning cruise",
+      "All national park entrance fees, permits, and tracker tips included",
+      "Private AC vehicle & professional chauffeur between all reserves"
+    ],
+    "createdAt": "2026-01-11T08:00:00.000Z"
+  },
+  {
+    "id": "honeymoon",
+    "category": "honeymoon",
+    "title": "Tropical Romance & Honeymoon Sanctuary",
+    "duration": "7 Days / 6 Nights",
+    "basePrice": 1120,
+    "popular": false,
+    "featured": true,
+    "published": true,
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+    "subtitle": "Secluded private pool villas, champagne sunsets, romantic tea estate retreats, and candlelit coastal dinners.",
+    "features": [
+      "Private Beachfront & Misty Mountain Pool Villas",
+      "Private Candlelit Beach Dinner with sparkling champagne",
+      "Couples Ayurvedic 90-Minute Spa Treatment & Herbal Bath",
+      "Luxury AC Private Chauffeur throughout entire journey",
+      "Complimentary Honeymoon Cake & Welcome Floral Setup",
+      "Sunset Madu River Private Boat Cruise through mangrove islets"
+    ],
+    "createdAt": "2026-01-12T08:00:00.000Z"
+  },
+  {
+    "id": "cultural-heritage",
+    "category": "short",
+    "title": "Cultural Triangle & Ancient Citadels",
+    "duration": "5 Days / 4 Nights",
+    "basePrice": 680,
+    "popular": false,
+    "featured": false,
+    "published": true,
+    "image": "https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?auto=format&fit=crop&w=900&q=80",
+    "subtitle": "Step back two millennia into royal Buddhist kingdoms, rock-cut cave temples, and sacred mountain shrines.",
+    "features": [
+      "Sigiriya Lion Rock 5th-century sky citadel guided climb",
+      "Dambulla Golden Cave Temple & 150+ gilded Buddha statues",
+      "Kandy Royal Palace & Sacred Tooth Relic evening puja ceremony",
+      "Peradeniya Royal Botanical Gardens royal palm avenues",
+      "Luxury boutique heritage stays in Habarana & Kandy",
+      "Minneriya National Park elephant gathering jeep safari"
+    ],
+    "createdAt": "2026-01-13T08:00:00.000Z"
+  },
+  {
+    "id": "highlands-tea",
+    "category": "short",
+    "title": "Highlands, Tea Trails & Scenic Rails",
+    "duration": "5 Days / 4 Nights",
+    "basePrice": 720,
+    "popular": false,
+    "featured": false,
+    "published": true,
+    "image": "https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=900&q=80",
+    "subtitle": "Breathe crisp alpine air across rolling emerald tea carpet hills, colonial hill stations, and iconic train viaducts.",
+    "features": [
+      "Private colonial planter bungalow & mountain view suites",
+      "1st Class reserved tickets on the legendary Ella blue train",
+      "Exclusive single-origin tea estate tasting & factory tour",
+      "Horton Plains national park hike to World's End precipice",
+      "Little Adam's Peak sunset hike & Nine Arch Bridge photography",
+      "High tea at historic Nuwara Eliya colonial club"
+    ],
+    "createdAt": "2026-01-14T08:00:00.000Z"
+  },
+  {
+    "id": "southern-coastal",
+    "category": "short",
+    "title": "Southern Coastline, Whales & Galle Fort",
+    "duration": "4 Days / 3 Nights",
+    "basePrice": 540,
+    "popular": false,
+    "featured": false,
+    "published": true,
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=80",
+    "subtitle": "Golden palm-lined bays, Dutch colonial ramparts, sea turtle sanctuaries, and ethical ocean whale watching.",
+    "features": [
+      "Mirissa luxury catamaran blue whale expedition",
+      "Galle Dutch Fort UNESCO walking tour with local historian",
+      "Boutique clifftop ocean resort with infinity pool",
+      "Kosgoda Sea Turtle Conservation hatchery visit",
+      "Sunset cocktails at Coconut Tree Hill overlooking Indian Ocean",
+      "Private airport transfers via Southern Expressway"
+    ],
+    "createdAt": "2026-01-15T08:00:00.000Z"
+  }
+]

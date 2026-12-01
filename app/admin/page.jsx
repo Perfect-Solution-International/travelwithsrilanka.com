@@ -12,13 +12,16 @@ import {
   SearchIcon,
   CloseIcon,
   CompassIcon,
-  AlertCircleIcon
+  AlertCircleIcon,
+  SparkleIcon
 } from '@/components/Icons';
+import { AdminPackagesTab, AdminBlogsTab, AdminGalleryTab } from '@/components/AdminContentManager';
 
 export default function AdminPortalPage() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
-  const [activeTab, setActiveTab] = useState('inquiries'); // overview | inquiries | reviews | settings
+  const [activeTab, setActiveTab] = useState('inquiries'); // overview | inquiries | reviews | packages | blogs | gallery | settings
+  const [sidebarOpen, setSidebarOpen] = useState(false);
 
   // Login form state
   const [loginForm, setLoginForm] = useState({ username: '', password: '' });
@@ -329,29 +332,137 @@ export default function AdminPortalPage() {
     );
   }
 
+  const TAB_META = {
+    overview: { title: 'Executive Overview', subtitle: 'Live bookings, pipeline revenue & recent inquiries' },
+    inquiries: { title: 'Inquiries & Bookings', subtitle: 'Manage guest tour requests, status updates & WhatsApp replies' },
+    reviews: { title: 'Guest Reviews', subtitle: 'Approve, feature, or moderate traveler testimonials' },
+    packages: { title: 'Tour Packages', subtitle: 'Create, edit & publish luxury Ceylon tour packages' },
+    blogs: { title: 'Blog & Travel Journal', subtitle: 'Write, edit & publish destination guides and articles' },
+    gallery: { title: 'Photos & Travel Reels', subtitle: 'Upload destination photos, MP4 reels, or social reel links' },
+    settings: { title: 'Security & Settings', subtitle: 'Update operator credentials and admin access' },
+  };
+  const currentTabMeta = TAB_META[activeTab] || TAB_META.overview;
+
+  const selectTab = (tab) => {
+    setActiveTab(tab);
+    setSidebarOpen(false);
+  };
+
   // 3. Authenticated Admin Dashboard
   return (
-    <div className="admin-portal-wrapper">
-      <div className="container" style={{ maxWidth: '1240px' }}>
-        {/* Top Header Bar */}
-        <header className="admin-top-bar glass-panel">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
-            <img 
-              src="/logo-transparent.png" 
-              alt="Logo" 
-              style={{ height: '42px', objectFit: 'contain' }}
-              onError={(e) => { e.target.src = '/logo.png'; }}
-            />
-            <div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <strong style={{ fontSize: '1.15rem' }}>Travel with Sri Lanka</strong>
-                <span className="glass-pill" style={{ fontSize: '0.7rem', color: '#059669', padding: '2px 8px', fontWeight: 700 }}>
-                  LIVE DESK
-                </span>
+    <div className="admin-shell">
+      {/* Mobile Sidebar Backdrop */}
+      {sidebarOpen && (
+        <div
+          className="admin-sidebar-backdrop"
+          onClick={() => setSidebarOpen(false)}
+          aria-hidden="true"
+        />
+      )}
+
+      {/* Docked Left Sidebar */}
+      <aside className={`admin-sidebar ${sidebarOpen ? 'open' : ''}`} aria-label="Admin Navigation">
+        <div className="admin-sidebar-brand">
+          <img 
+            src="/logo-transparent.png?v=9" 
+            alt="Travel with Sri Lanka" 
+            style={{ height: '86px', width: 'auto', maxWidth: '195px', objectFit: 'contain' }}
+            onError={(e) => { e.target.src = '/logo.png'; }}
+          />
+          <div style={{ textAlign: 'center' }}>
+            <div style={{ fontFamily: 'var(--font-heading)', fontWeight: 800, fontSize: '0.94rem', lineHeight: 1.2, color: 'var(--text-primary)' }}>
+              Travel with Sri Lanka
+            </div>
+            <span style={{ display: 'inline-block', marginTop: '4px', fontSize: '0.62rem', fontWeight: 700, letterSpacing: '0.07em', color: '#34d399', background: 'rgba(5, 150, 105, 0.14)', border: '1px solid rgba(5, 150, 105, 0.35)', padding: '1px 8px', borderRadius: '999px' }}>
+              LIVE DESK
+            </span>
+          </div>
+        </div>
+
+        <nav className="admin-sidebar-nav">
+          <div className="admin-nav-group-label">Workspace</div>
+          <button type="button" className={`admin-tab-btn ${activeTab === 'overview' ? 'active' : ''}`} onClick={() => selectTab('overview')}>
+            <CompassIcon size={16} color="currentColor" />
+            <span>Overview</span>
+          </button>
+          <button type="button" className={`admin-tab-btn ${activeTab === 'inquiries' ? 'active' : ''}`} onClick={() => selectTab('inquiries')}>
+            <MailIcon size={16} color="currentColor" />
+            <span style={{ flex: 1 }}>Inquiries</span>
+            {pendingInquiriesCount > 0 && (
+              <span className="admin-nav-badge">{pendingInquiriesCount}</span>
+            )}
+          </button>
+          <button type="button" className={`admin-tab-btn ${activeTab === 'reviews' ? 'active' : ''}`} onClick={() => selectTab('reviews')}>
+            <StarIcon size={16} color="currentColor" />
+            <span style={{ flex: 1 }}>Reviews</span>
+            <span className="admin-nav-count">{reviews.length}</span>
+          </button>
+
+          <div className="admin-nav-group-label" style={{ marginTop: '8px', borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: '10px' }}>CMS &amp; Content</div>
+          <button type="button" className={`admin-tab-btn ${activeTab === 'packages' ? 'active' : ''}`} onClick={() => selectTab('packages')}>
+            <DiamondIcon size={16} color="currentColor" />
+            <span>Tour Packages</span>
+          </button>
+          <button type="button" className={`admin-tab-btn ${activeTab === 'blogs' ? 'active' : ''}`} onClick={() => selectTab('blogs')}>
+            <SparkleIcon size={16} color="currentColor" />
+            <span>Blog</span>
+          </button>
+          <button type="button" className={`admin-tab-btn ${activeTab === 'gallery' ? 'active' : ''}`} onClick={() => selectTab('gallery')}>
+            <CompassIcon size={16} color="currentColor" />
+            <span>Photos &amp; Reels</span>
+          </button>
+
+          <div className="admin-nav-group-label" style={{ marginTop: '8px', borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: '10px' }}>System</div>
+          <button type="button" className={`admin-tab-btn ${activeTab === 'settings' ? 'active' : ''}`} onClick={() => selectTab('settings')}>
+            <ShieldIcon size={16} color="currentColor" />
+            <span>Security &amp; Settings</span>
+          </button>
+        </nav>
+
+        <div className="admin-sidebar-footer">
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '10px' }}>
+            <div style={{ width: '32px', height: '32px', borderRadius: '50%', background: 'rgba(5, 150, 105, 0.2)', border: '1px solid rgba(52, 211, 153, 0.4)', color: '#34d399', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 800, fontSize: '0.78rem', flexShrink: 0 }}>
+              {(currentUser?.name || currentUser?.username || 'A').slice(0, 2).toUpperCase()}
+            </div>
+            <div style={{ minWidth: 0 }}>
+              <div style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--text-primary)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+                {currentUser?.name || currentUser?.username}
               </div>
-              <small style={{ color: 'var(--text-secondary)', fontSize: '0.78rem' }}>
-                Logged in as <strong>{currentUser?.name || currentUser?.username}</strong> ({currentUser?.role})
-              </small>
+              <div style={{ fontSize: '0.7rem', color: 'var(--text-muted)' }}>
+                {currentUser?.role || 'superadmin'}
+              </div>
+            </div>
+          </div>
+          <button 
+            type="button" 
+            onClick={handleLogout}
+            className="btn-solid-outline"
+            style={{ width: '100%', justifyContent: 'center', padding: '8px 14px', fontSize: '0.82rem', borderColor: 'rgba(239, 68, 68, 0.4)', color: '#f87171' }}
+          >
+            <span>Sign Out</span>
+          </button>
+        </div>
+      </aside>
+
+      {/* Main Content Area */}
+      <div className="admin-main">
+        <header className="admin-topbar">
+          <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+            <button
+              type="button"
+              className="admin-mobile-menu-btn"
+              onClick={() => setSidebarOpen((v) => !v)}
+              aria-label="Toggle Menu"
+            >
+              ☰
+            </button>
+            <div>
+              <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.3rem', fontWeight: 800, margin: 0, lineHeight: 1.2 }}>
+                {currentTabMeta.title}
+              </h1>
+              <p style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', margin: '2px 0 0 0' }}>
+                {currentTabMeta.subtitle}
+              </p>
             </div>
           </div>
 
@@ -365,56 +476,10 @@ export default function AdminPortalPage() {
               <CompassIcon size={14} color="var(--brand-gold)" />
               <span>View Live Website</span>
             </Link>
-            <button 
-              type="button" 
-              onClick={handleLogout}
-              className="btn-solid-outline"
-              style={{ padding: '7px 16px', fontSize: '0.82rem', borderColor: 'rgba(239, 68, 68, 0.4)', color: '#f87171' }}
-            >
-              <span>Sign Out</span>
-            </button>
           </div>
         </header>
 
-        {/* Admin Navigation Tabs */}
-        <div className="admin-nav-tabs">
-          <button 
-            type="button" 
-            className={`admin-tab-btn ${activeTab === 'overview' ? 'active' : ''}`}
-            onClick={() => setActiveTab('overview')}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-          >
-            <CompassIcon size={14} color="currentColor" />
-            <span>Overview</span>
-          </button>
-          <button 
-            type="button" 
-            className={`admin-tab-btn ${activeTab === 'inquiries' ? 'active' : ''}`}
-            onClick={() => setActiveTab('inquiries')}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-          >
-            <MailIcon size={14} color="currentColor" />
-            <span>Inquiries &amp; Bookings ({inquiries.length})</span>
-          </button>
-          <button 
-            type="button" 
-            className={`admin-tab-btn ${activeTab === 'reviews' ? 'active' : ''}`}
-            onClick={() => setActiveTab('reviews')}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-          >
-            <StarIcon size={14} color="currentColor" />
-            <span>Reviews ({reviews.length})</span>
-          </button>
-          <button 
-            type="button" 
-            className={`admin-tab-btn ${activeTab === 'settings' ? 'active' : ''}`}
-            onClick={() => setActiveTab('settings')}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
-          >
-            <ShieldIcon size={14} color="currentColor" />
-            <span>Security &amp; Settings</span>
-          </button>
-        </div>
+        <div className="admin-main-body">
 
         {/* TAB 1: OVERVIEW METRICS */}
         {activeTab === 'overview' && (
@@ -560,7 +625,7 @@ export default function AdminPortalPage() {
             </div>
 
             {/* Inquiries Table */}
-            <div className="glass-panel" style={{ padding: '24px', borderRadius: '16px' }}>
+            <div className="glass-panel" style={{ padding: '16px 18px', borderRadius: '16px' }}>
               <div className="admin-table-wrap">
                 <table className="admin-table">
                   <thead>
@@ -590,7 +655,7 @@ export default function AdminPortalPage() {
                         );
                         return (
                           <tr key={inq.id}>
-                            <td>
+                            <td style={{ whiteSpace: 'nowrap' }}>
                               <strong style={{ color: 'var(--brand-cyan-accent)', fontSize: '0.88rem' }}>{inq.id}</strong>
                               <small style={{ display: 'block', color: 'var(--text-secondary)', fontSize: '0.7rem' }}>
                                 {new Date(inq.createdAt).toLocaleDateString()}
@@ -601,18 +666,18 @@ export default function AdminPortalPage() {
                               <small style={{ display: 'block', color: 'var(--text-secondary)' }}>{inq.email}</small>
                               <small style={{ display: 'block', color: 'var(--brand-gold)' }}>{inq.phone}</small>
                             </td>
-                            <td>{inq.country || 'N/A'}</td>
+                            <td style={{ whiteSpace: 'nowrap' }}>{inq.country || 'N/A'}</td>
                             <td>
-                              <strong style={{ fontSize: '0.88rem' }}>{inq.package}</strong>
+                              <strong style={{ fontSize: '0.86rem' }}>{inq.package}</strong>
                               <small style={{ display: 'block', color: 'var(--text-secondary)' }}>{inq.travelers} Guests</small>
                             </td>
-                            <td>{inq.date}</td>
+                            <td style={{ whiteSpace: 'nowrap' }}>{inq.date}</td>
                             <td>
                               <select 
                                 value={inq.status}
                                 onChange={(e) => handleUpdateInquiryStatus(inq.id, e.target.value)}
                                 className="glass-input"
-                                style={{ padding: '4px 8px', fontSize: '0.78rem', borderRadius: '6px' }}
+                                style={{ padding: '5px 8px', fontSize: '0.76rem', borderRadius: '8px', minWidth: '112px', width: 'auto' }}
                               >
                                 <option value="pending">PENDING</option>
                                 <option value="contacted">CONTACTED</option>
@@ -750,6 +815,15 @@ export default function AdminPortalPage() {
           </div>
         )}
 
+        {/* TAB 3B: TOUR PACKAGES */}
+        {activeTab === 'packages' && <AdminPackagesTab showToast={showToast} />}
+
+        {/* TAB 3C: BLOG */}
+        {activeTab === 'blogs' && <AdminBlogsTab showToast={showToast} />}
+
+        {/* TAB 3D: PHOTOS & REELS */}
+        {activeTab === 'gallery' && <AdminGalleryTab showToast={showToast} />}
+
         {/* TAB 4: SECURITY & SETTINGS */}
         {activeTab === 'settings' && (
           <div style={{ maxWidth: '640px', margin: '0 auto' }}>
@@ -827,6 +901,8 @@ export default function AdminPortalPage() {
             </div>
           </div>
         )}
+          </div>
+        </div>
 
         {/* Selected Inquiry Modal */}
         {selectedInquiry && (
@@ -922,7 +998,6 @@ export default function AdminPortalPage() {
             <span style={{ fontSize: '0.88rem', fontWeight: 500 }}>{toast}</span>
           </div>
         )}
-      </div>
     </div>
   );
 }

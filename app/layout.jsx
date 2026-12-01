@@ -1,5 +1,6 @@
 import { Outfit, Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
+import WhatsAppButton from '@/components/WhatsAppButton';
 
 const outfit = Outfit({
   subsets: ['latin'],
@@ -31,6 +32,7 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         {children}
+        <WhatsAppButton />
       </body>
     </html>
   );

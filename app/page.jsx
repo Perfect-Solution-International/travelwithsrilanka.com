@@ -65,7 +65,7 @@ export default function HomePage() {
     setPrefilledPackage('custom');
     const notesEl = document.getElementById('book-notes');
     if (notesEl) {
-      notesEl.value = `Custom Plan: ${quoteData.days} Days for ${quoteData.travelers} traveler(s). Accommodation: ${quoteData.hotelTier}. Total: ${formatPrice(quoteData.grandTotalUSD)}.`;
+      notesEl.value = `Custom Plan: ${quoteData.days} Days for ${quoteData.travelers} traveler(s). Accommodation: ${quoteData.hotelTier}. Vehicle: ${quoteData.vehicle}.`;
     }
     const bookingSec = document.getElementById('booking-section');
     if (bookingSec) {

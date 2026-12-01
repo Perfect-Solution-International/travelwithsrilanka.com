@@ -40,8 +40,8 @@ export default function TourModal({ tour, formatPrice, onClose, onBookNow }) {
           <span className="glass-pill" style={{ padding: '4px 12px', fontSize: '0.8rem', color: '#059669', fontWeight: 700 }}>
             {tour.duration}
           </span>
-          <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.5rem', fontWeight: 800, color: 'var(--brand-cyan-accent)' }}>
-            {formatPrice(tour.basePrice)}
+          <span style={{ fontSize: '0.84rem', fontWeight: 600, color: 'var(--brand-cyan-accent)' }}>
+            Custom Private Quote
           </span>
         </div>
 

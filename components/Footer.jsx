@@ -18,7 +18,7 @@ export default function Footer() {
         {/* Brand Column */}
         <div>
           <div className="footer-logo-wrap">
-            <Link prefetch={false} href="/" aria-label="Travel with Sri Lanka">
+            <Link prefetch={false} href="/" aria-label="Travel with Sri Lanka" className="footer-logo-link">
               <picture>
                 <source srcSet="/logo-optimized.webp" type="image/webp" />
                 <img 
@@ -32,11 +32,11 @@ export default function Footer() {
                 />
               </picture>
             </Link>
-            <div>
-              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.25rem', fontWeight: 800, display: 'block' }}>
+            <div className="footer-brand-text">
+              <span className="footer-brand-title">
                 <span className="brand-light-blue">TRAVEL WITH</span> <span className="highlight-gold">SRI LANKA</span>
               </span>
-              <span style={{ fontSize: '0.62rem', letterSpacing: '0.12em', color: 'var(--brand-gold)' }}>
+              <span className="footer-brand-subtitle">
                 BY HOBBY &amp; TOURS · LUXURY EXPEDITIONS
               </span>
             </div>
@@ -93,6 +93,8 @@ export default function Footer() {
             <li><Link prefetch={false} href="/packages">Wildlife &amp; Leopard Safari (6 Days)</Link></li>
             <li><Link prefetch={false} href="/packages">Honeymoon &amp; Luxury Villas (7 Days)</Link></li>
             <li><Link prefetch={false} href="/trip-planner">Customized Itinerary Planner</Link></li>
+            <li><Link prefetch={false} href="/blog">Sri Lanka Travel Blog</Link></li>
+            <li><Link prefetch={false} href="/gallery">Photos &amp; Reels Gallery</Link></li>
             <li><Link prefetch={false} href="/why-us">Why Travel With Us</Link></li>
             <li><Link prefetch={false} href="/reviews">Traveler Reviews</Link></li>
           </ul>
